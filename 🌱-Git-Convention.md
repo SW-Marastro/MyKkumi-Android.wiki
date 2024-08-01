@@ -1,4 +1,4 @@
-## ✅ Commit Message
+### ✅ Commit Message
 **Jira 티켓번호 [라벨]  #이슈번호 - 변경 내용**
 ```
 FIX : 버그, 오류 해결
@@ -65,7 +65,7 @@ SECURITY : 보안적인 기능 추가
 ## 참고할만한 자료(선택)
 ```
 
-### Pull Request Template
+### ✅ Pull Request Template
 ```
 ## 구현내용
 ### 1. 이걸했습니다
