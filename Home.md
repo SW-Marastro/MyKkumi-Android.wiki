@@ -1,1 +1,1 @@
-Welcome to the MyKkumi-Android wiki!
+- [🌱 Git Convention](https://github.com/SW-Marastro/MyKkumi-Android/wiki/%F0%9F%8C%B1-Git-Convention)
